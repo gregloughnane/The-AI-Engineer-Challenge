@@ -44,7 +44,15 @@ Got everything in place? Let's move on!
 
      > Note: This command uses SSH. If you haven't set up SSH with GitHub, the command will fail. In that case, use HTTPS by replacing `git@github.com:` with `https://github.com/`. GitHub no longer accepts account passwords for Git over HTTPS, so use a GitHub Personal Access Token when prompted for a password, or authenticate with GitHub CLI / Git Credential Manager.
 
-3. Verify your git setup:
+3. Hop into the freshly cloned repository and open it in your coding environment of choice: Cursor, VS Code, Claude Code, GitHub Copilot, or any other AI coding harness.
+
+     ```bash
+     cd The-AI-Engineer-Challenge
+     ```
+
+     > Heads up: git commands only work from *inside* the repo folder. Run them from the parent folder and git will hit you with `fatal: not a git repository`. Once you open this folder in your editor, its terminal starts here automatically.
+
+4. Verify your git setup:
 
      ```bash
      # Check that your remote is set up correctly
@@ -58,12 +66,6 @@ Got everything in place? Let's move on!
      ```
 
      <!-- > Need more help with git? Check out our [Detailed Git Setup Guide](docs/GIT_SETUP.md) for a comprehensive walkthrough of git configuration and best practices. -->
-
-4. Open the freshly cloned repository in your coding environment of choice: Cursor, VS Code, Claude Code, GitHub Copilot, or any other AI coding harness.
-
-     ```bash
-     cd The-AI-Engineer-Challenge
-     ```
 
 5. Check out the existing backend code found in `/api/index.py`, and review `AGENTS.md` for the shared AI coding assistant instructions.
 
